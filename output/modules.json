@@ -1,0 +1,18 @@
+[
+  {
+    "module": "User Management",
+    "Description": "User management provides comprehensive tools for managing users, roles, and access permissions across the platform.",
+    "Submodules": {
+      "Access Control": "Manages user permissions and role-based access control",
+      "User Provisioning": "Handles user creation, updates, and deprovisioning workflows"
+    }
+  },
+  {
+    "module": "Analytics Dashboard",
+    "Description": "The analytics dashboard provides real-time insights and reporting capabilities for monitoring platform metrics.",
+    "Submodules": {
+      "Reports": "Generates customizable reports and data exports",
+      "Metrics": "Tracks and displays key performance indicators"
+    }
+  }
+]
